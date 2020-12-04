@@ -8,5 +8,5 @@ Welcome to the ceng-407-408-2020-2021-Creating-a-website-with-Bootstrap wiki!
 * [Literature-Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Creating-a-website-with-Bootstrap/wiki/Literature-Review)
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Creating-a-website-with-Bootstrap/wiki/Project-Work-Plan)
 * [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Creating-a-website-with-Bootstrap/wiki/Project-Web-Page)
-* [Software Requirements Specification (SRS)] (https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Creating-a-website-with-Bootstrap/wiki/Software-Requirements-Specification-(SRS))
+*[Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Creating-a-website-with-Bootstrap/wiki/Software-Requirements-Specification-(SRS))
 * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Creating-a-website-with-Bootstrap/wiki/Software-Design-Description-(SDD))
