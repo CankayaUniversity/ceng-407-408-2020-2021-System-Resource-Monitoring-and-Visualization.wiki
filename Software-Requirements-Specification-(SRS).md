@@ -1,5 +1,5 @@
 ## **Software Requirements Specification (SRS)**
-1.	INTRODUCTION
+* 1.	INTRODUCTION
 
 1.1	Purpose
 
