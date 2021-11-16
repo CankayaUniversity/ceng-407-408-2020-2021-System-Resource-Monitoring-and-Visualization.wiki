@@ -1,1 +1,1 @@
-[CENG407_Project_Presentation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/CENG407%20_Project_Presentation.pptx)
+[CENG407_Project_Presentation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/CENG407%20_Project_Presentation.pptx)
