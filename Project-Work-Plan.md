@@ -1,1 +1,1 @@
-[Work Plan For Ceng407](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/CENG407_Work-Plan.png)
+[Work Plan For Ceng-407](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/CENG407_Work-Plan.png)
