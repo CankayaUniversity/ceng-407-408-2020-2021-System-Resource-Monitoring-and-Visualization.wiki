@@ -7,7 +7,7 @@ This document is intended to test the functionality of the website pages and che
 ## 1.3 Scope
 This document covers all login, registration, password reset, forgot user password and what it can do after login. Each page and its functions will be examined in detail. This document describes test cases as pass/fail design. The purpose of the document explains what to test and how to test it.
 ## 1.4 Terminology
--------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/Terminology.png)
 # 2. FEATURES TO BE TESTED
 ## 2.1 Home Page (HP)
 Users enter an email and password. Then clicking the Login button. After clicking the login button, you will be redirected to the home page if the email and password are correct.
