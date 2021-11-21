@@ -39,7 +39,7 @@ The Login button directs to the After Login Home Page.
 #### 6.1.1.2 Register (HP.Register_BTN)
 The Register button directs to the Register Page.
 ### 6.1.2 Test Cases
-HP-------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/HP.png)
 ## 6.2 Register Page (RP)
 ### 6.2.1 Subfeatures to be tested
 #### 6.2.1.1 Register (RP.Register_BTN)
@@ -47,7 +47,7 @@ The Register button creates a new account.
 #### 6.2.1.2 Login (RP.Login_BTN)
 The Login button directs to the Home Page.
 ### 6.2.2 Test Cases
-RP-------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/RP.png)
 ## 6.3 Forgot Password (FP)
 ### 6.3.1 Subfeatures to be tested
 #### 6.3.1.1 Recovery Password (FP.RP_BTN)
@@ -55,7 +55,7 @@ The Recovery Password button directs to the Reset Password Page.
 #### 6.3.1.2 Back to Login (FP.BL_BTN)
 The Back to Login button directs to the Home Page.
 ### 6.3.2 Test Cases
-FP-------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/FP.png)
 ## 6.4 Reset Password (RP)
 ### 6.4.1 Subfeatures to be tested
 #### 6.4.1.1 Reset (RP.Reset_BTN)
@@ -63,7 +63,7 @@ The Reset button user’s password will create new user password.
 #### 6.4.1.2 Back to Login (RP.BL_BTN)
 The Back to Login button directs to the Home Page.
 ### 6.4.2 Test Cases
-RP-------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/RP2.png)
 ## 6.5 After Login Home Page (ALHP)
 ### 6.5.1 Subfeatures to be tested
 #### 6.5.1.1 Open VM (ALHP.OVM_BTN)
@@ -73,4 +73,4 @@ The Dark button turns off After Login Home Page to dark.
 #### 6.5.1.3 Logout (ALHP.LO_BTN)
 The Logout button logs the user out of the system.
 ### 6.5.2 Test Cases
-ALHP-----------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/ALHP.png)
