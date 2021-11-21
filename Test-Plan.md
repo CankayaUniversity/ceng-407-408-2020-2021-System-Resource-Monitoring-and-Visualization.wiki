@@ -1,7 +1,7 @@
 # 1. INTRODUCTION
 This test plan creates the test processes to be applied for the System Resource Monitoring and Visualization system. This document contains details about features and test scenarios that will and will not be tested.
 ## 1.1 Version Control
--------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/Version.png)
 ## 1.2 Overview
 This document is intended to test the functionality of the website pages and check whether the   project fulfills the requirements specified in the SRS and SDD phases.
 ## 1.3 Scope
