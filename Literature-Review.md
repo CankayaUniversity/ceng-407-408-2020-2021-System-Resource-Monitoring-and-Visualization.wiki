@@ -1,23 +1,3 @@
-##                                                  ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING 
-##                                                     COMPUTER ENGINEERING DEPARTMENT
-
-##                                                                CENG 407
-##                                               Innovative System Design and Development I
-
-##                                         BOOTSTRAP BASED THEME MODIFICATION AND CREATING SAMPLE ADMIN PAGE
-##                                                                LITERATURE REVIEW
-### Füsun Funda AKAY
-### 201511001
-### İbrahim Arda ACAR
-### 201611003
-### Mustafa AYDEMIR
-### 201211007
-
-### Advisor: Asst. Prof. Sibel Tarıyan Özyer
-
-
-
-
 ### Abstract
 
 In this project Virtual Machine will be controlled and visualization of the machine data will be carried out. Windows operating system will be used to take out the virtual machines data. The data will be taken from virtual machine. Virtual machines data samples can be processor spending, ram spending, how many user are available in the operating system, what are the IP addresses of the users, how many hours has it been open..etc. Data will be visualized by using website. In this website authentication will be carried out. If enough time is available in the project plan, Stationary virtual machine can be started by using a website by sending a message or command to the server. PHP or Python programming languages will be worked in the project implementation. Moreover, Bootstrap framework can be used to implementation.  
