@@ -68,7 +68,7 @@ This button directs to the Home Page.
 ### 6.4.1 Subfeatures to be tested
 #### 6.4.1.1 Add VM (ALHP.Add Server_BTN)
 This button direct to the Add Server Page.
-#### 6.4.1.2 Dark (ALHP.Moon_BTN)**
+#### 6.4.1.2 Dark (ALHP.Moon_BTN)
 The Dark button turns off After Login Home Page to dark.
 #### 6.4.1.3 User Name (ALHP.UName_BTN)
 This button open the Manage Profile menu
@@ -88,7 +88,7 @@ This button take to full screen.
 ### 6.5.1 Subfeatures to be tested
 #### 6.5.1.1 Add to vm list this machine (ASP.Save_BTN)
 If the Name field is empty give an error, otherwise go to the installation page.
-#### 6.5.1.2 Dark (ASP.Moon_BTN)**
+#### 6.5.1.2 Dark (ASP.Moon_BTN)
 The Dark button turns off After Login Home Page to dark.
 #### 6.5.1.3 User Name (ASP.UName_BTN)
 This button open the Manage Profile menu
@@ -108,7 +108,7 @@ This button take to full screen.
 ### 6.6.1 Subfeatures to be tested
 #### 6.6.1.1 Download Agent (IP.Download Agent_BTN)
 This button download agent on the virtual machine.
-#### 6.6.1.2 Dark (IP.Moon_BTN)**
+#### 6.6.1.2 Dark (IP.Moon_BTN)
 The Dark button turns off After Login Home Page to dark.
 #### 6.6.1.3 User Name (IP.UName_BTN)
 This button open the Manage Profile menu
@@ -128,7 +128,7 @@ This button take to full screen.
 ### 6.7.1 Subfeatures to be tested
 #### 6.7.1.1 Change profile features (SP.Save_BTN)
 If there is a space, do not change it, change the changed ones in the database.
-#### 6.7.1.2 Dark (SP.Moon_BTN)**
+#### 6.7.1.2 Dark (SP.Moon_BTN)
 The Dark button turns off After Login Home Page to dark.
 #### 6.7.1.3 User Name (SP.UName_BTN)
 This button open the Manage Profile menu
@@ -152,7 +152,7 @@ This button Set the user's role to Admin.
 This button set the user's role to User.
 #### 6.8.1.1 Change profile features (UP.Delete_BTN)
 This button delete the user.
-#### 6.8.1.2 Dark (UP.Moon_BTN)**
+#### 6.8.1.2 Dark (UP.Moon_BTN)
 The Dark button turns off After Login Home Page to dark.
 #### 6.8.1.3 User Name (UP.UName_BTN)
 This button open the Manage Profile menu
