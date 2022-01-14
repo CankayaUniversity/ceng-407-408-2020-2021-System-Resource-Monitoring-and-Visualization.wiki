@@ -268,3 +268,10 @@ This button take to full screen.
 ### 7.8.6 UP.Settings_BTN
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPS.png)
 ### 7.8.7 UP.Logout_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPLogout.png)
+### 7.8.8 UP.Servers_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPSe.png)
+### 7.8.9 UP.Users_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPUsers.png)
+### 7.8.10 UP.Sphere_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPSphere.png)
