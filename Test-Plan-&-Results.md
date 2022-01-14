@@ -238,3 +238,33 @@ This button take to full screen.
 ### 7.6.8 IP.Sphere_BTN
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DIPSp.png)
 ## 7.7 SP
+### 7.7.1 SP.Save_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DSP.png)
+### 7.7.2 SP.Moon_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DSM.png)
+### 7.7.3 SP.UName_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DSU.png)
+### 7.7.4 SP.Setings_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DSPS.png)
+### 7.7.5 SP.Logout_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DSPL.png)
+### 7.7.6 SP.Servers_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DSPSe.png)
+### 7.7.7 SP.Users_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DSPUs.png)
+### 7.7.8 SP.Sphere_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DSPSp.png)
+## 7.8 UP
+### 7.8.1 UP.Make Admin_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPA.png)
+### 7.8.2 UP.Make User_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPU.png)
+### 7.8.3 UP.Delete_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPD.png)
+### 7.8.4 UP.Moon_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPM.png)
+### 7.8.5 UP.UName_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPUname.png)
+### 7.8.6 UP.Settings_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPS.png)
+### 7.8.7 UP.Logout_BTN
