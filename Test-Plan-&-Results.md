@@ -168,3 +168,73 @@ If the user is not admin, give an error message, if it is admin, direct it to th
 This button take to full screen.
 ### 6.8.2 Test Cases
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/UP.png)
+# 7. Detailed Test Cases
+## 7.1 HP 
+### 7.1.1 HP.Sign in_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DHPS.png)
+### 7.1.2 HP.Create an Account
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DHPC.png)
+### 7.1.3 HP.Forgot Password
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DHPF.png)
+## 7.2 RP
+### 7.2.1 RP.Sign up_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DRPS.png)
+### 7.2.2 RP.Sign in instead_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DRPSI.png)
+## 7.3 FP
+### 7.3.1 FP.Sign in_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DFPS.png)
+### 7.3.2 FP.Back to login_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DFPB.png)
+## 7.4 ALHP
+### 7.4.1 ALHP.Add Server_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DALHPA.png)
+### 7.4.2 ALHP.Moon_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DALHPM.png)
+### 7.4.3 ALHP.UName_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DALHPU.png)
+### 7.4.4 ALHP.Settings_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DALHPS.png)
+### 7.4.5 ALHP.Logout_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DALHPL.png)
+### 7.4.6 ALHP.Servers_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DALHPSe.png)
+### 7.4.7 ALHP.Users_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DALHPUs.png)
+### 7.4.8 ALHP.Sphere_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DALHPSp.png)
+## 7.5 ASP
+### 7.5.1 ALHP.Save_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/ASPS.png)
+### 7.5.2 ASP.Moon_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/ASPM.png)
+### 7.5.3 ASP.UName_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/ASPU.png)
+### 7.5.4 ASP.Settings_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/ASPSe.png)
+### 7.5.5 ASP.Logout_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/ASPL.png)
+### 7.5.6 ASP.Servers_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/ASPSer.png)
+### 7.5.7 ASP.Users_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/ASPUs.png)
+### 7.5.8 ASP.Sphere_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/ASPSp.png)
+## 7.6 IP
+### 7.6.1 IP.Download Agent_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DIPA.png)
+### 7.6.2 IP.Moon_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DIPM.png)
+### 7.6.3 UName_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DIPU.png)
+### 7.6.4 IP.Settings_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DIPS.png)
+### 7.6.5 IP.Logout_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DIPL.png)
+### 7.6.6 IP.Servers_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DIPSe.png)
+### 7.6.7 IP.Users_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DIPUs.png)
+### 7.6.8 IP.Sphere_BTN
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DIPSp.png)
+## 7.7 SP
