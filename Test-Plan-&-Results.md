@@ -260,7 +260,7 @@ This button take to full screen.
 ### 7.8.2 UP.Make User_BTN
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPU.png)
 ### 7.8.3 UP.Delete_BTN
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPD.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPDeleteU.png)
 ### 7.8.4 UP.Moon_BTN
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-System-Resource-Monitoring-and-Visualization/blob/main/docs/DUPM.png)
 ### 7.8.5 UP.UName_BTN
